@@ -1,0 +1,16 @@
+@Entity
+public class Expense {
+
+@PrimaryKey(autoGenerate = true)
+public int id;
+
+public String title;
+public double amount;
+public String type;
+}Expense expense = new Expense();
+expense.title="Food";
+expense.amount=200;
+expense.type="Expense";
+
+database.expenseDao().insert(expense);implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+
